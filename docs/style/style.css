@@ -1,3 +1,22 @@
+.navbar {
+    z-index: 1030;
+}
+
+body {
+    padding-top: 56px;
+}
+
+.profile-image {
+    width: 120px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.project-image {
+    height: 180px;
+    object-fit: cover;
+}
+
 .fade-section {
     opacity: 0;
     transform: translateY(30px);
