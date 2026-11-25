@@ -340,30 +340,45 @@
                     collaboration.
                 </p>
 
-                <form action="mailto:ton.email@example.com" method="post" enctype="text/plain">
+                <form action="https://formspree.io/f/xzerokdl" method="POST">
+                    <div class="form-honeypot" aria-hidden="true">
+                        <label for="contact-website">Laisse ce champ vide</label>
+                        <input type="text" id="contact-website" name="_gotcha" tabindex="-1"
+                            autocomplete="off">
+                    </div>
                     <div class="row g-3">
                         <div class="col-md-6">
                             <label for="nom" class="form-label">Nom</label>
                             <input type="text" class="form-control" id="nom" name="nom" placeholder="Votre nom"
-                                required>
+                                maxlength="100" autocomplete="name" required>
                         </div>
 
                         <div class="col-md-6">
                             <label for="email" class="form-label">Email</label>
                             <input type="email" class="form-control" id="email" name="email"
-                                placeholder="votre.email@example.com" required>
+                                placeholder="votre.email@example.com" maxlength="254" autocomplete="email" required>
                         </div>
 
                         <div class="col-12">
                             <label for="sujet" class="form-label">Sujet</label>
                             <input type="text" class="form-control" id="sujet" name="sujet"
-                                placeholder="Sujet du message" required>
+                                placeholder="Sujet du message" maxlength="150" required>
                         </div>
 
                         <div class="col-12">
                             <label for="message" class="form-label">Message</label>
                             <textarea class="form-control" id="message" name="message" rows="5"
-                                placeholder="Votre message" required></textarea>
+                                placeholder="Votre message" maxlength="5000" required></textarea>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="verification-addition" class="form-label" id="verification-question">
+                                Vérification : combien font 3 + 4 ?
+                            </label>
+                            <input type="number" class="form-control" id="verification-addition"
+                                inputmode="numeric" min="2" max="18" required
+                                aria-describedby="verification-aide">
+                            <div class="form-text" id="verification-aide">Résous l’addition pour vérifier que tu es une personne.</div>
                         </div>
 
                         <div class="col-12">
@@ -463,6 +478,7 @@
 
     <script src="./script/flecheHaut.js"></script>
     <script src="./script/animationBlocs.js"></script>
+    <script src="./script/formulaireContact.js"></script>
 
 </body>
 

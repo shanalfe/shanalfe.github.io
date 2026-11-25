@@ -17,6 +17,14 @@ body {
     object-fit: cover;
 }
 
+.form-honeypot {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
 .fade-section {
     opacity: 0;
     transform: translateY(30px);
