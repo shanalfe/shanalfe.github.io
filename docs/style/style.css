@@ -40,6 +40,16 @@ body {
     margin: 0;
 }
 
+.pms-logo {
+    width: 100px;
+    height: auto;
+}
+
+.ftb-logo {
+    width: 140px;
+    height: auto;
+}
+
 .card-body > * + * {
     margin-top: 1rem;
 }
